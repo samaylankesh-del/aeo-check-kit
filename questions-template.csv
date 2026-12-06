@@ -1,0 +1,9 @@
+type,pattern,example_local,example_professional
+finding,best [service] near me,best family dentist near me,best personal injury lawyer near me
+finding,who can [job] in [area],who can fix a leaking roof in north Austin,who can help with a small business tax return in Leeds
+comparing,[business A] or [business B],Brindlecombe Dental or Larkmoor Dental?,Smith & Co or Patel Accountants?
+switching,alternatives to [competitor],alternatives to Larkmoor Dental,alternatives to a big-four accountant for a small firm
+problem,what should I do about [problem],what should I do about a cracked tooth on a Saturday,what should I do if my landlord keeps my deposit
+local,[service] in [area] open [time],family dentist in north Austin open Saturdays,employment lawyer in Dublin free first consultation
+by_name,what is [business] like,what is Brindlecombe Dental like?,is Smith & Co any good for small businesses?
+by_name,how much does [business] charge,how much does Brindlecombe Dental charge for a check-up?,how much does Smith & Co charge for bookkeeping?

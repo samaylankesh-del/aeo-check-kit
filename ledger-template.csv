@@ -1,0 +1,2 @@
+date,question_id,question,tool,run,named,position,named_instead,wrong_facts,cited_sites,notes
+2026-01-01,Q01,best family dentist near me,chatgpt,1,no,,Larkmoor Dental; Ostervale Dental,,example.com/best-dentists,example row (made-up businesses)
