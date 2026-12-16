@@ -14,6 +14,11 @@ A free, plain kit for checking whether a business is recommended by AI tools (Ch
 4. Ask more than once. AI answers change between runs, so report "named in X of Y runs, on this date", never one screenshot.
 5. Make your fixes, then re-check the same questions on Day 10 and Day 30. Keep a few control questions you didn't work on.
 
+## Data
+`data/agency-websites-ai-search-2026.csv`: aggregate AI-readiness figures for 18,374 small agency websites (robots.txt rules for AI crawlers, structured data, who sells AI search). Write-up: https://anseo.cc/agency-websites-ai-search-study. Free single-site check: https://anseo.cc/ai-crawler-checker
+
+**Worked example.** Anseo runs this kit on its own company in public, with every dated result: https://anseo.cc/anseo-ai-search-test
+
 ## Honest limits
 Nobody controls which businesses an AI tool names. This kit measures; it can't promise a result.
 
